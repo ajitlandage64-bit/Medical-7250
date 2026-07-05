@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MedStore ERP</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_billing">Billing</string>
+    <string name="nav_purchase">Purchase</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_suppliers">Suppliers</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_accounting">Accounting</string>
+    <string name="nav_settings">Settings</string>
+</resources>
